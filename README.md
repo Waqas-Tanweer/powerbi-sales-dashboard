@@ -21,5 +21,6 @@ This project analyzes sales performance across regions and product categories us
 - Built KPI-driven dashboard for business decisions
 
 ## Dashboard Preview
-![alt text](image.png)
+<img width="1311" height="738" alt="image" src="https://github.com/user-attachments/assets/e4a2f752-ce7c-45b9-8a98-b4d824dc9f9c" />
+
 
